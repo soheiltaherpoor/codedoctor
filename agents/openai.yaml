@@ -1,0 +1,4 @@
+interface:
+  display_name: CodeDoctor
+  short_description: Prioritize technical debt with maintainability evidence
+  default_prompt: Use $codedoctor to assess maintainability, change risk and technical debt using repository evidence and prioritized corrective work. Respond in my language.
